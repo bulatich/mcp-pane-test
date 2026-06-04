@@ -1,0 +1,6 @@
+packages:
+  - 'packages/*'
+  - 'fixtures/*'
+allowBuilds:
+  esbuild: set this to true or false
+auto-install-peers: true

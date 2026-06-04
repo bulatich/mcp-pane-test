@@ -1,0 +1,65 @@
+{
+  "name": "@mcp-pane/test",
+  "version": "0.1.0",
+  "description": "Vitest/Jest utilities for testing MCP Apps — Model Context Protocol servers with interactive UIs",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./matchers": {
+      "types": "./dist/matchers.d.ts",
+      "import": "./dist/matchers.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "test": "vitest run",
+    "prepublishOnly": "npm run build && npm test",
+    "clean": "rm -rf dist"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-apps",
+    "model-context-protocol",
+    "testing",
+    "vitest",
+    "jest"
+  ],
+  "license": "MIT",
+  "homepage": "https://github.com/bulatich/mcp-pane-test/tree/main/packages/test#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bulatich/mcp-pane-test.git",
+    "directory": "packages/test"
+  },
+  "bugs": {
+    "url": "https://github.com/bulatich/mcp-pane-test/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "peerDependencies": {
+    "vitest": ">=1.0.0"
+  },
+  "peerDependenciesMeta": {
+    "vitest": {
+      "optional": true
+    }
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0"
+  },
+  "devDependencies": {
+    "@mcp-pane/shared": "workspace:*",
+    "vitest": "^2.0.0"
+  }
+}

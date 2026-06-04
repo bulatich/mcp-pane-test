@@ -1,0 +1,21 @@
+node_modules/
+dist/
+*.tsbuildinfo
+.DS_Store
+*.log
+.env
+.env.local
+
+# Playwright
+playwright-report/
+test-results/
+**/playwright-report/
+**/test-results/
+
+# Build artifacts of fixtures (rebuilt by CI)
+fixtures/*/dist/
+
+# IDE
+.vscode/
+.idea/
+*.swp

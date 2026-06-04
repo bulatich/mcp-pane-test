@@ -1,0 +1,22 @@
+{
+  "name": "mcp-pane-test-monorepo",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "pnpm -r build",
+    "test": "pnpm --filter @mcp-pane/test test && pnpm --filter @mcp-pane/playwright test",
+    "test:vitest": "pnpm --filter @mcp-pane/test test",
+    "test:playwright": "pnpm --filter @mcp-pane/playwright test",
+    "build:fixture": "pnpm --filter @mcp-pane/sample-server build",
+    "clean": "pnpm -r exec rm -rf dist node_modules"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsup": "^8.5.1",
+    "typescript": "^5.5.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
