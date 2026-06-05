@@ -42,16 +42,13 @@ importers:
 
   packages/playwright:
     dependencies:
+      '@mcp-pane/test':
+        specifier: workspace:*
+        version: link:../test
       '@modelcontextprotocol/sdk':
         specifier: ^1.29.0
         version: 1.29.0(zod@4.4.3)
     devDependencies:
-      '@mcp-pane/shared':
-        specifier: workspace:*
-        version: link:../shared
-      '@mcp-pane/test':
-        specifier: workspace:*
-        version: link:../test
       '@playwright/test':
         specifier: ^1.48.0
         version: 1.60.0
